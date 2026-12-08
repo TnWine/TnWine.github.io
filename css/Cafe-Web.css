@@ -1,0 +1,440 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    font-size: 14px;
+    color: #222222;
+    background-color: #ffffff;
+}
+
+a {
+    text-decoration: none;
+    color: #222222;
+}
+
+.clear {
+    clear: both;
+}
+
+.container {
+    width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.tan {
+    color: #c7a079;
+}
+
+.brown {
+    color: #96746b;
+}
+
+.header {
+    height: 76px;
+    padding-top: 24px;
+}
+
+.logo {
+    float: left;
+    font-size: 26px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #96746b;
+}
+
+.nav-links {
+    float: right;
+    list-style-type: none;
+    padding-top: 6px;
+}
+
+.nav-links li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.nav-links li a {
+    font-size: 14px;
+    font-weight: bold;
+    color: #222222;
+}
+
+.hero {
+    height: 620px;
+    background-color: #0d0d0d;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+.hero-content {
+    padding-top: 230px;
+}
+
+.hero-title {
+    font-size: 56px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+.hero-text {
+    margin: 14px 0 22px 0;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.dark-btn {
+    display: inline-block;
+    padding: 14px 20px;
+    background-color: #322a27;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.section-space {
+    margin-top: 64px;
+}
+
+.title {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.sub {
+    font-size: 15px;
+    font-style: italic;
+    color: #c7a079;
+    margin-bottom: 4px;
+}
+
+.section-heading {
+    display: inline-block;
+    padding: 4px 12px;
+    border-bottom: 2px solid #c7a079;
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #222222;
+}
+
+.tile {
+    float: left;
+    width: 48.5%;
+    height: 340px;
+    margin-right: 3%;
+    margin-bottom: 30px;
+    padding: 105px 0 0 55px;
+    background-color: #2b2118;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+.tile-heading {
+    width: 280px;
+    margin-bottom: 14px;
+    font-size: 32px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+.tile-link {
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: underline;
+    color: #ffffff;
+    text-shadow: 1px 1px 3px #000000;
+}
+
+.product {
+    float: left;
+    width: 24.25%;
+    margin-right: 1%;
+    margin-bottom: 24px;
+}
+
+.photo {
+    height: 340px;
+    background-color: #d4d2d3;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+.product-name {
+    margin-top: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    color: #222222;
+}
+
+.stars {
+    margin: 4px 0;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #c7a079;
+}
+
+.price {
+    font-size: 15px;
+    color: #222222;
+}
+
+.discount {
+    height: 340px;
+    padding-top: 110px;
+    text-align: center;
+    background-color: #0b1a10;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+.discount-sub {
+    font-size: 16px;
+    font-style: italic;
+    color: #ffffff;
+    text-shadow: 1px 1px 3px #000000;
+}
+
+.discount-heading {
+    margin: 8px 0 20px 0;
+    font-size: 32px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+.grey-btn {
+    display: inline-block;
+    padding: 10px 22px;
+    background-color: rgba(255, 255, 255, 0.4);
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.box {
+    float: left;
+    width: 49.3%;
+    height: 640px;
+    margin-right: 1.4%;
+    padding: 36px 28px 24px 28px;
+    background-color: #f2f2f2;
+}
+
+.field-label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #222222;
+}
+
+.field {
+    display: block;
+    width: 100%;
+    height: 40px;
+    margin-bottom: 16px;
+    padding: 0 12px;
+    border: 1px solid #ffffff;
+    background-color: #ffffff;
+    font-size: 13px;
+}
+
+.request-box {
+    display: block;
+    width: 100%;
+    height: 165px;
+    margin-bottom: 16px;
+    padding: 12px;
+    border: 1px solid #ffffff;
+    background-color: #ffffff;
+}
+
+.center-label {
+    margin: 26px 0 16px 0;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    color: #222222;
+}
+
+.radios {
+    text-align: center;
+}
+
+.inline-label {
+    display: inline;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.inline-check {
+    position: relative;
+    top: 2px;
+    margin: 0 4px 0 12px;
+}
+
+.payment {
+    padding-top: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.payment-title {
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.cards-img {
+    width: 150px;
+}
+
+.payment-sub {
+    margin-top: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.agree {
+    margin-top: 4px;
+}
+
+.submit-btn {
+    display: block;
+    width: 100%;
+    height: 42px;
+    margin-top: 12px;
+    border: 1px solid #c7a079;
+    background-color: #c7a079;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.footer {
+    margin-top: 64px;
+    background-color: #1a100f;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+.overlay {
+    padding: 58px 0;
+    background-color: rgba(0, 0, 0, 0.65);
+    color: #ffffff;
+}
+
+.col {
+    float: left;
+    width: 24.25%;
+    margin-right: 1%;
+    font-size: 14px;
+}
+
+.footer-heading {
+    margin-bottom: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.footer-text {
+    margin-bottom: 10px;
+}
+
+.post-title {
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.gap {
+    margin-top: 22px;
+}
+
+.hours-table {
+    border-collapse: collapse;
+    font-size: 13px;
+    color: #ffffff;
+}
+
+.hours-th {
+    text-align: left;
+    font-weight: bold;
+    padding: 3px 6px 6px 0;
+}
+
+.hours-td {
+    padding: 3px 6px 3px 0;
+}
+
+.search-input {
+    width: 170px;
+    height: 40px;
+    padding: 0 8px;
+    border: 1px solid #ffffff;
+    background-color: #ffffff;
+}
+
+.search-btn {
+    width: 80px;
+    height: 40px;
+    border: 1px solid #c7a079;
+    background-color: #c7a079;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.bottom {
+    padding: 18px 0;
+    background-color: #1a100f;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.third {
+    float: left;
+    width: 33.33%;
+    text-align: center;
+}
+
+.footer-brand {
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+.social-icon {
+    width: 24px;
+    margin: 0 4px;
+}
+
+.left {
+    text-align: left;
+}
+
+.right {
+    text-align: right;
+}
+
+.last {
+    margin-right: 0;
+}
